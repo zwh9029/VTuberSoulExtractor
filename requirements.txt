@@ -1,0 +1,12 @@
+numpy
+soundfile
+tqdm
+jieba
+zhconv
+librosa
+mlx-whisper
+inaSpeechSegmenter
+yt-dlp
+openai
+imageio-ffmpeg
+modelscope

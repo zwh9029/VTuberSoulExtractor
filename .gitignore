@@ -1,0 +1,9 @@
+# 数据文件
+data/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
